@@ -1,0 +1,24 @@
+{
+  "name": "a11ykite-pdf-auditor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A11yKite — Media & PDF Accessibility Auditor for WordPress",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "node scripts/build-assets.mjs",
+    "test": "vitest run",
+    "lint:wporg": "node scripts/lint-wporg.mjs",
+    "zip": "node scripts/package-wporg-zip.mjs",
+    "wp:start": "npx @wp-playground/cli@latest server --mount-dir \"./plugin/a11ykite-pdf-auditor\" \"/wordpress/wp-content/plugins/a11ykite-pdf-auditor\" --wp=latest --php=8.3 --port=9400 --login"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "pdfjs-dist": "^4.8.69"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "vitest": "^3.0.0"
+  }
+}

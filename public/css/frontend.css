@@ -1,0 +1,50 @@
+/* A11yKite opt-in frontend helpers. Loaded only when a helper is enabled in A11yKite settings. */
+
+/* Visually hidden text that stays available to assistive technology. */
+.akpa-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* Skip link: hidden until it receives keyboard focus. */
+.akpa-skip-link {
+	position: fixed;
+	top: -9999px;
+	left: 16px;
+	z-index: 100000;
+	background: #1d2327;
+	color: #ffffff;
+	padding: 12px 18px;
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-decoration: none;
+	border-radius: 4px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.akpa-skip-link:focus {
+	top: 16px;
+	color: #ffffff;
+	outline: 3px solid #005fcc;
+	outline-offset: 2px;
+}
+
+/* Visible keyboard focus indicator (scoped by body class added only when enabled). */
+body.akpa-focus-outline a:focus-visible,
+body.akpa-focus-outline button:focus-visible,
+body.akpa-focus-outline input:focus-visible,
+body.akpa-focus-outline select:focus-visible,
+body.akpa-focus-outline textarea:focus-visible,
+body.akpa-focus-outline summary:focus-visible,
+body.akpa-focus-outline [tabindex]:focus-visible {
+	outline: 3px solid #005fcc !important;
+	outline-offset: 2px !important;
+}
