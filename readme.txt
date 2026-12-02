@@ -3,7 +3,7 @@ Contributors: joohaimac
 Tags: accessibility, wcag, pdf, ada, audit
 Requires at least: 6.4
 Tested up to: 7.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -32,6 +32,10 @@ Many accessibility plugins only check HTML or display a generic warning when a p
 = Important Legal & Technical Disclaimer =
 
 **Automated checks cannot detect all WCAG 2.2 accessibility criteria and do not constitute legal certification** of compliance with the Americans with Disabilities Act (ADA Title II / Title III), Section 508, or the European Accessibility Act (EAA). Manual keyboard navigation testing, screen reader verification, and editorial review remain essential for comprehensive accessibility conformance.
+
+= Website & Optional Commercial Extension =
+
+Visit the [A11yKite website](https://a11ykite.pages.dev/) for documentation and details about the optional standalone commercial extension for sequential multi-page site crawls, run-over-run violation diffs, printable white-label client HTML reports, bulk image alt editing, and scheduled reminder emails.
 
 == Installation ==
 
@@ -105,6 +109,9 @@ To rebuild `admin/assets/dist/` from the bundled source (requires Node.js >= 20)
 
 == Changelog ==
 
+= 1.0.1 =
+* Added official plugin website URI (`https://a11ykite.pages.dev/`) and documentation link in plugin metadata and `readme.txt`.
+
 = 1.0.0 =
 * Initial release.
 * Added local browser-side WCAG 2.2 AA page and post auditing via bundled `axe-core` (`4.14.1`) with manual tab-retry fallback for strict frame headers.
@@ -113,6 +120,9 @@ To rebuild `admin/assets/dist/` from the bundled source (requires Node.js >= 20)
 * Added opt-in frontend helpers (`skip_link`, `focus_outline`, `new_tab_warning`) via `wp_enqueue_scripts`, excluded from cart and checkout screens.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Adds official A11yKite website and documentation links to plugin metadata and directory listing.
 
 = 1.0.0 =
 Initial release of A11yKite — Media & PDF Accessibility Auditor.

@@ -1,11 +1,13 @@
 <?php
 /**
  * Plugin Name:       A11yKite — Media & PDF Accessibility Auditor
+ * Plugin URI:        https://a11ykite.pages.dev/
  * Description:       Client-side WCAG 2.2 page scanner, Media Library PDF tag auditor, and missing alt text editor. Automated checks cannot detect all WCAG 2.2 criteria and do not constitute legal certification.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      8.0
  * Author:            A11yKite Contributors
+ * Author URI:        https://a11ykite.pages.dev/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       a11ykite-pdf-auditor
@@ -18,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'AKPA_VERSION' ) ) {
-	define( 'AKPA_VERSION', '1.0.0' );
+	define( 'AKPA_VERSION', '1.0.1' );
 }
 
 if ( ! defined( 'AKPA_PLUGIN_FILE' ) ) {
